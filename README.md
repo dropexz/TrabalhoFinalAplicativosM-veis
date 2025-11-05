@@ -30,8 +30,6 @@ ui/
 ├─ screens/ → Telas Compose (Home, Details, Favorites)
 └─ viewmodel/ → ViewModels que conectam UI e dados
 
-yaml
-Copiar código
 
 ---
 
@@ -52,8 +50,6 @@ Copiar código
 │ releaseDate : String│
 └────────────────────┘
 
-yaml
-Copiar código
 
 ---
 
@@ -78,9 +74,6 @@ Base URL: `https://api.themoviedb.org/3/`
 
 1. Crie um arquivo `local.properties` na raiz do projeto com sua chave TMDb:
    TMDB_API_KEY=sua_chave_aqui
-
-yaml
-Copiar código
 2. Sincronize o Gradle (`File → Sync Project with Gradle Files`)
 3. Execute o app em um emulador ou dispositivo físico
 
